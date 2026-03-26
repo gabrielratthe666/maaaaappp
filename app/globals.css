@@ -1,0 +1,16 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #05010a;
+  color: #f5ecff;
+}
+button, input, select, textarea {
+  font: inherit;
+}
+input, select, textarea {
+  background: rgba(255,255,255,0.06);
+  color: white;
+  border: 1px solid rgba(255,255,255,0.12);
+}
+textarea { resize: vertical; }
